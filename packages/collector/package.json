@@ -30,7 +30,7 @@
     "vitest": "^4.1.5"
   },
   "description": "Command-line collector for Vakatime AI coding analytics.",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+ssh://git@github.com/esyion/vakatime-cli.git",
